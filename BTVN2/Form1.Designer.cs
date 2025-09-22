@@ -197,7 +197,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(791, 450);
             this.Controls.Add(this.NutAn);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.button1);
@@ -210,8 +210,9 @@
             this.Controls.Add(this.TuaDe);
             this.Controls.Add(this.DonDatHang);
             this.Name = "Form1";
-            this.Text = "Form1";
+            this.Text = "Chương trình đặt hàng";
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.Form1_FormClosing);
+            this.Load += new System.EventHandler(this.Form1_Load);
             this.NhomDS.ResumeLayout(false);
             this.groupBox1.ResumeLayout(false);
             this.ResumeLayout(false);

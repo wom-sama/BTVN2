@@ -132,6 +132,7 @@ namespace BTVN2
 
         private void textBox2_Leave(object sender, EventArgs e)
         {
+            // khi rời khỏi textbox thì sẽ gửi một sự kiện KeyDown với phím Enter để kiểm tra
             KeyEventArgs args = new KeyEventArgs(Keys.Enter);
             textBox2_KeyDown(sender, args);
         }
@@ -172,6 +173,11 @@ namespace BTVN2
             {
                 e.Cancel = true; // Ngăn không cho đóng Form
             }
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }
